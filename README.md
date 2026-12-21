@@ -368,6 +368,19 @@ Metadata below was checked against GitHub in April 2026. Stars, language, licens
 
 ---
 
+#### [Fish Audio MCP](https://github.com/AceDataCloud/FishMCP)
+> **Description:** An open-source connector for preparing short narration pickups from an approved script, then retrieving several audio jobs in one call for an editor to review. It requires an Ace Data Cloud account and metered hosted synthesis.
+
+- **GitHub:** [github.com/AceDataCloud/FishMCP](https://github.com/AceDataCloud/FishMCP)
+- **Stars:** 1 ⭐ (2026-12-21)
+- **Language:** Python
+- **License:** MIT
+- **Last Commit:** 2026-12-15
+- **Category:** tts, batch task retrieval, MCP
+- **Best for:** Retaining task IDs for several narration pickups and retrieving them together for episode editing.
+
+---
+
 #### [Bark](https://github.com/suno-ai/bark)
 > **Description:** Bark is a text-prompted generative audio model rather than a narrow TTS engine, which makes it useful for podcast trailers, sonic experiments, bumpers, and synthetic sound design. The README and repo positioning emphasize generative audio outputs, not just plain spoken text. That makes it less predictable for standard narration, but more interesting for creative producers who want weird, branded, or story-driven audio elements inside a show. It remains one of the most visible GitHub audio-generation repos.
 
